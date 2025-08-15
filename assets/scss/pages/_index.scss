@@ -67,16 +67,16 @@
 }
 
 .text-ellipsis-4 {
-    display: -webkit-box; /* 設定為彈性容器 */
-    overflow: hidden; /* 超出內容隱藏 */
-    -webkit-line-clamp: 4; /* 限制顯示行數為 4 行 */
+    display: -webkit-box; // 設定為彈性容器
+    overflow: hidden; // 超出內容隱藏
+    -webkit-line-clamp: 4; // 限制顯示行數為 4 行
     line-clamp: 4;
-    -webkit-box-orient: vertical; /* 垂直排列 */
+    -webkit-box-orient: vertical; // 垂直排列
     text-overflow: ellipsis;
 }
 
 // 為什麼選擇職旅
-// 對話框
+// 對話框裝飾
 .text-box {
     display: flex;
     justify-content: center;
@@ -138,16 +138,16 @@
 .reason-comment {
     display: flex;
     align-items: center;
-    gap: 16px; /* 文字與線的間距 */
-    /* 如果要強制單行顯示就打開： */
-    /* white-space: nowrap; */
+    gap: 16px; // 文字與線的間距
+    // 如果要強制單行顯示就打開：
+    // white-space: nowrap;
     @include media-breakpoint-up(md) {
         gap: 24px;
     }
 
     &::after {
         content: "";
-        flex: 1 1 auto; /* 自動把剩餘寬度變成線 */
+        flex: 1 1 auto; // 自動把剩餘寬度變成線
         height: 1px;
         background: $natural-85;
     }
