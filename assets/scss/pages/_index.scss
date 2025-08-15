@@ -1,0 +1,207 @@
+// hero 區塊
+.hero {
+    background: url(/assets/images/index/gradient-ball.png) no-repeat center
+        40px / 800px;
+}
+
+.hero-title {
+    font-weight: bold;
+    font-size: 32px;
+
+    @include media-breakpoint-up(md) {
+        font-size: 64px;
+    }
+    @include media-breakpoint-up(lg) {
+        font-size: 80px;
+    }
+}
+
+.hero-width {
+    max-width: 815px;
+}
+
+// 職旅故事
+.career-story {
+    position: relative;
+
+    &::before {
+        content: "";
+        position: absolute;
+        left: 0;
+        bottom: 0;
+        width: 100%;
+        height: 200px;
+        background-color: $natural-95;
+    }
+}
+
+.logo-icon {
+    width: 48px;
+    @include media-breakpoint-up(md) {
+        width: 96px;
+    }
+}
+
+.story-swiper {
+    .swiper-slide {
+        max-width: 400px;
+        max-height: 706px;
+
+        &:hover img {
+            transform: scale(1.05);
+        }
+    }
+}
+
+.story-img {
+    aspect-ratio: 4 / 5;
+    position: relative;
+    .badge {
+        position: absolute;
+        top: 12px;
+        left: 12px;
+    }
+    img {
+        transition: transform 0.3s;
+    }
+}
+
+.text-ellipsis-4 {
+    display: -webkit-box; /* 設定為彈性容器 */
+    overflow: hidden; /* 超出內容隱藏 */
+    -webkit-line-clamp: 4; /* 限制顯示行數為 4 行 */
+    line-clamp: 4;
+    -webkit-box-orient: vertical; /* 垂直排列 */
+    text-overflow: ellipsis;
+}
+
+// 為什麼選擇職旅
+// 對話框
+.text-box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 17.8px;
+
+    width: 120px;
+    height: 50px;
+    border-radius: 12px;
+    border: 2px solid $primary;
+    position: relative;
+
+    &::before {
+        content: "";
+        position: absolute;
+        left: 50%;
+        bottom: -16px;
+        transform: translateX(-50%);
+        border-top: 14px solid $primary;
+        border-left: 14px solid transparent;
+        border-right: 14px solid transparent;
+    }
+
+    &::after {
+        content: "";
+        position: absolute;
+        left: 50%;
+        bottom: -13.5px;
+        transform: translateX(-50%);
+        border-top: 16px solid $white;
+        border-left: 16px solid transparent;
+        border-right: 16px solid transparent;
+    }
+}
+
+.reason-overlay {
+    position: absolute;
+    z-index: 1;
+    inset: 0;
+    background-color: rgba($black, 0.5);
+    opacity: 0;
+    transition: all 0.3s;
+
+    &:hover {
+        opacity: 1;
+    }
+}
+
+.reason-tag {
+    position: absolute;
+    z-index: 2;
+    left: 0;
+    bottom: 0;
+    background-color: $white;
+    padding: 12px 24px 12px 12px;
+    border-top-right-radius: 12px;
+}
+
+.reason-comment {
+    display: flex;
+    align-items: center;
+    gap: 16px; /* 文字與線的間距 */
+    /* 如果要強制單行顯示就打開： */
+    /* white-space: nowrap; */
+    @include media-breakpoint-up(md) {
+        gap: 24px;
+    }
+
+    &::after {
+        content: "";
+        flex: 1 1 auto; /* 自動把剩餘寬度變成線 */
+        height: 1px;
+        background: $natural-85;
+    }
+}
+
+// 遇見你的職涯夥伴
+.career-partner {
+    background: url(/assets/images/index/gradient-ball.png) no-repeat
+        calc(100% + 160px) calc(100% + 160px) / 400px;
+
+    @include media-breakpoint-up(md) {
+        background: url(/assets/images/index/gradient-ball.png) no-repeat
+            calc(100% + 180px) calc(100% + 300px) / 800px;
+    }
+}
+
+// 服務流程
+.progress-swiper {
+    .swiper-slide {
+        width: 306px;
+    }
+}
+
+.progress-tag {
+    position: absolute;
+    top: 0;
+    left: 0;
+    border-bottom-right-radius: 12px;
+}
+
+// FAQ
+.faq {
+    background: url(/assets/images/index/bg-grid.png) repeat top left / 200px
+        200px;
+}
+
+// 預設：顯示向左黑色；向下隱藏
+.icon-collapsed {
+    display: inline-block;
+    color: $black;
+}
+.icon-expanded {
+    display: none;
+}
+
+// 展開時：隱藏向左、顯示向下（primary 色
+.faq-toggle[aria-expanded="true"] .icon-collapsed {
+    display: none;
+}
+.faq-toggle[aria-expanded="true"] .icon-expanded {
+    display: inline-block;
+    color: var(--bs-primary);
+}
+
+.border-dash-top {
+    border-top: 1px dashed $natural-85;
+}

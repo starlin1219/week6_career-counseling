@@ -1,0 +1,88 @@
+// label 文字顏色
+.form-floating:focus-within > label {
+    color: $natural-50;
+}
+.form-check > label {
+    font-size: 0.875rem;
+}
+
+// 邊框顏色
+.form-control:focus {
+    border-color: $primary;
+}
+.form-select:focus {
+    border-color: $primary;
+}
+// radio/checkbox 的 focus 狀態陰影
+.form-check-input:focus {
+    box-shadow: none;
+}
+
+// 修改 radio 樣式
+input[type="radio"] {
+    position: relative;
+    // radio 選中狀態的樣式
+    &:checked {
+        background-color: #fff; // 保持外圈白色
+        border: 1px solid $primary; // 藍色邊框
+    }
+}
+input[type="radio"]:checked::before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 12px;
+    height: 12px;
+    background-color: $primary; // 藍色實心點
+    border-radius: 50%;
+}
+
+// 表單驗證
+// 驗證成功的綠色邊框改成主色系及修改陰影
+.was-validated .form-control:valid:focus,
+.form-control.is-valid:focus {
+    border-color: $primary;
+    box-shadow: 0 0 0 0.25rem $primary-90;
+}
+
+// 驗證通過的 radio/checkbox，後面的 <label> 元素文字顏色
+.was-validated .form-check-input:valid ~ .form-check-label,
+.form-check-input.is-valid ~ .form-check-label {
+    color: $black;
+}
+// 驗證成功的 radio/checkbox 陰影
+.was-validated .form-check-input:valid:focus,
+.form-check-input.is-valid:focus {
+    box-shadow: none;
+}
+
+// 驗證通過且已勾選 — radio
+.was-validated .form-check-input[type="radio"]:valid:checked,
+.form-check-input.is-valid[type="radio"]:checked {
+    background-color: $white;
+    border: 1px solid $primary; // 藍色邊框
+}
+// 驗證通過且已勾選 — checkbox
+.was-validated .form-check-input[type="checkbox"]:valid:checked,
+.form-check-input.is-valid[type="checkbox"]:checked {
+    background-color: $primary;
+}
+
+// 驗證失敗的 radio/checkbox，後面的 <label> 元素文字顏色
+.was-validated .form-check-input:invalid ~ .form-check-label,
+.form-check-input.is-invalid ~ .form-check-label {
+    color: $black;
+}
+
+// 驗證失敗的 radio/checkbox 背景顏色
+.was-validated .form-check-input:invalid,
+.form-check-input.is-invalid {
+    background-color: $danger-90;
+}
+// 驗證失敗的 radio/checkbox 陰影
+.was-validated .form-check-input:invalid:focus,
+.form-check-input.is-invalid:focus {
+    box-shadow: none;
+}

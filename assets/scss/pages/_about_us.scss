@@ -1,0 +1,74 @@
+// 精實的職旅夥伴
+.partner-swiper {
+    height: 576px;
+
+    .swiper-slide {
+        width: 320px;
+    }
+}
+
+.hashtags {
+    min-height: 64px;
+}
+
+.dialog_box {
+    width: 120px;
+    height: 50px;
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    margin-bottom: 35.8px;
+
+    @include media-breakpoint-up(md) {
+        margin-bottom: 43.8px;
+    }
+
+    &::after {
+        content: "";
+        position: absolute;
+        left: 50%;
+        bottom: -14px;
+        transform: translateX(-50%);
+        width: 0;
+        height: 0;
+        border-left: 19.8px solid transparent; // 左右透明邊
+        border-right: 19.8px solid transparent;
+        border-top: 19.8px solid #fff; // 三角形顏色
+    }
+}
+
+// 公司資訊
+.table-width {
+    width: 120px;
+}
+
+.company-info {
+    position: relative;
+    z-index: 0;
+    &::before {
+        position: absolute;
+        content: "";
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: min(100%, 979px);
+        background-color: $natural-95;
+        z-index: -1;
+    }
+}
+
+.company-map {
+    aspect-ratio: 303 / 200;
+    min-height: 200px;
+
+    img {
+        object-fit: cover;
+        height: 100%;
+    }
+
+    @include media-breakpoint-up(md) {
+        aspect-ratio: 3 / 1;
+    }
+}

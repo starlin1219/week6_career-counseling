@@ -1,0 +1,10 @@
+.decoration {
+    display: none;
+
+    @media (min-width: 1024px) {
+        display: block;
+        position: absolute;
+        top: 0;
+        right: 40px;
+    }
+}

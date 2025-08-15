@@ -1,0 +1,25 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap");
+
+@import "../../node_modules/bootstrap/scss/functions";
+@import "./utils/variables";
+@import "../../node_modules/bootstrap";
+
+@import "./utils/utilities";
+@import "bootstrap/scss/utilities/api";
+
+@import "./base/base";
+
+@import "./components/buttons";
+
+@import "./layout/header";
+@import "./layout/footer";
+@import "./layout/banner";
+@import "./layout/reservation_card";
+@import "./layout/forms";
+
+@import "./pages/index";
+@import "./pages/user";
+@import "./pages/about_us";
+@import "./pages/service_plan";
+@import "./pages/contact";
+@import "./pages/privacy_policy";

@@ -1,0 +1,98 @@
+// 導覽列 navbar
+.navbar-brand {
+    width: 92px;
+
+    @include media-breakpoint-up(md) {
+        width: 124px;
+    }
+}
+
+.nav-head-fill {
+    border-radius: 1rem;
+    padding: 1rem;
+
+    @include media-breakpoint-up(lg) {
+        padding: 0.5rem 1.5rem;
+    }
+    &:hover {
+        background-color: $natural-90;
+    }
+    &:active {
+        background-color: $natural-90;
+    }
+}
+
+.user-image {
+    width: 44px;
+    height: 44px;
+}
+
+// user offcanvas
+.offcanvas-header {
+    padding: 24px 24px 16px 24px;
+}
+
+.offcanvas-body {
+    padding: 0 24px 24px 24px;
+}
+
+.login-btn {
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 1.2;
+    padding: 8px 0;
+}
+
+// login modal
+.login-modal {
+    max-width: 1200px;
+}
+
+/* 1024px 以下讓 .modal-dialog 變全螢幕 */
+@media (max-width: 1024px) {
+    .modal-fullscreen-lg2-down {
+        width: 100vw;
+        max-width: none;
+        height: 100%;
+        margin: 0;
+
+        .modal-content {
+            height: 100%;
+            border: 0;
+            border-radius: 0;
+        }
+        .modal-body {
+            overflow-y: auto;
+        }
+    }
+}
+
+.login-close {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    @include media-breakpoint-up(md) {
+        top: 24px;
+        right: 24px;
+    }
+}
+
+.login-img {
+    max-width: 700px;
+    display: none;
+    @media (min-width: 1024px) {
+        display: block;
+    }
+}
+
+.form-floating > .form-control,
+.form-floating > .form-control-plaintext.password-input {
+    padding-right: 44px;
+}
+
+.password-icon {
+    position: absolute;
+    top: 50%;
+    right: 12px;
+    transform: translateY(-50%);
+}

@@ -1,0 +1,24 @@
+.banner {
+    background: url(/assets/images/service/banner-bg.png) repeat 0 0 / 50%;
+
+    .banner-person {
+        display: none;
+        position: absolute;
+        right: calc(50% - 520px);
+        bottom: -8px;
+        z-index: 1;
+    }
+
+    @media (min-width: 1024px) {
+        background: url(/assets/images/service/banner-bg-pc.png) no-repeat 0 0 /
+            cover;
+
+        .banner-person {
+            display: block;
+        }
+    }
+}
+
+.ph-width {
+    max-width: 800px;
+}

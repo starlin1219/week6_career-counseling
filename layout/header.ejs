@@ -1,0 +1,512 @@
+<nav class="navbar navbar-expand-lg border-bottom">
+    <div class="container-lg">
+        <a class="navbar-brand" href="index.html">
+            <img src="/assets/images/logo.svg" alt="logo" />
+        </a>
+
+        <!-- offcanvas -->
+        <div
+            class="offcanvas offcanvas-end"
+            tabindex="-1"
+            id="navbarOffcanvas"
+            aria-labelledby="navbarOffcanvasLabel"
+        >
+            <div class="offcanvas-header">
+                <button
+                    type="button"
+                    class="btn btnClose border-0"
+                    data-bs-dismiss="offcanvas"
+                    aria-label="Close"
+                >
+                    <span class="material-icons-outlined d-block"> close </span>
+                </button>
+            </div>
+            <div class="offcanvas-body d-flex flex-column">
+                <ul
+                    class="navbar-nav mx-lg-auto gap-6 gap-lg-3 text-center h-100"
+                >
+                    <li class="nav-item">
+                        <a
+                            class="nav-link nav-head-fill"
+                            href="service_plan.html"
+                            >服務方案</a
+                        >
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link nav-head-fill" href="about_us.html"
+                            >關於職旅</a
+                        >
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link nav-head-fill" href="contact.html"
+                            >聯絡我們</a
+                        >
+                    </li>
+                    <li class="d-lg-none mt-auto">
+                        <button
+                            type="button"
+                            class="btn btn-secondary w-100 login-btn"
+                        >
+                            登入/註冊
+                        </button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- 登入註冊 -->
+        <button
+            type="button"
+            class="btn btn-outline-natural-85 py-2 px-4 px-md-6 ms-auto"
+            data-bs-toggle="modal"
+            data-bs-target="#loginModal"
+        >
+            登入/註冊
+        </button>
+
+        <!-- 使用者區塊 -->
+        <!-- <a href="user.html" class="fw-medium ms-auto order-lg-last">
+            <img
+                src="/assets/images/avatar.png"
+                alt="user-image"
+                class="user-image rounded-circle me-2 border"
+            />Mokumaru
+        </a> -->
+
+        <!-- offcanvas 切換按鈕 -->
+        <button
+            class="navbar-toggler ms-3"
+            type="button"
+            data-bs-toggle="offcanvas"
+            data-bs-target="#navbarOffcanvas"
+            aria-controls="navbarOffcanvas"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+        >
+            <span class="navbar-toggler-icon"></span>
+        </button>
+    </div>
+</nav>
+
+<!-- Login Modal -->
+<div
+    class="modal fade"
+    id="loginModal"
+    data-bs-backdrop="static"
+    data-bs-keyboard="false"
+    tabindex="-1"
+    aria-labelledby="loginModal"
+    aria-hidden="true"
+>
+    <div
+        class="modal-dialog modal-dialog-centered modal-fullscreen-lg2-down login-modal"
+    >
+        <div class="modal-content overflow-hidden">
+            <div class="modal-body p-0">
+                <main>
+                    <div class="d-flex">
+                        <!-- 登入 modal 圖片 -->
+                        <div class="overflow-hidden login-img">
+                            <img
+                                src="/assets/images/about/login.png"
+                                alt="login-img"
+                                class="object-fit-cover h-100"
+                            />
+                        </div>
+                        <!-- 登入 modal 內容 -->
+                        <div class="p-6 p-sm-12 flex-grow-1 position-relative">
+                            <button
+                                class="btn border-0 login-close btnClose"
+                                data-bs-dismiss="modal"
+                                aria-label="Close"
+                            >
+                                <span class="material-icons-outlined d-block">
+                                    close
+                                </span>
+                            </button>
+                            <!-- 登入標題 -->
+                            <h1
+                                class="text-center fs-3 fs-md-2 fw-bold mb-6 mb-md-12"
+                            >
+                                登入
+                            </h1>
+                            <!-- 第三方登入 -->
+                            <div class="vstack gap-4 pb-6 mb-6 border-bottom">
+                                <button
+                                    type="button"
+                                    class="btn btn-outline-natural-85 btn-rwd"
+                                >
+                                    <img
+                                        src="/assets/images/google.svg"
+                                        alt="Google"
+                                        class="me-sm-1"
+                                        width="20px"
+                                    />Google
+                                </button>
+                                <button
+                                    type="button"
+                                    class="btn btn-outline-natural-85 btn-rwd"
+                                >
+                                    <img
+                                        src="/assets/images/discord.svg"
+                                        alt="Discord"
+                                        class="me-sm-1"
+                                        width="20px"
+                                    />Discord
+                                </button>
+                            </div>
+                            <!-- 登入表單 -->
+                            <div class="mb-6 mb-md-12">
+                                <form
+                                    action="/"
+                                    method="get"
+                                    class="needs-validation"
+                                    novalidate
+                                >
+                                    <!-- 帳號 -->
+                                    <div class="form-floating mb-4">
+                                        <input
+                                            type="text"
+                                            class="form-control"
+                                            name="login-account"
+                                            id="login-account"
+                                            placeholder="帳號"
+                                            required
+                                        />
+                                        <label for="login-account">帳號</label>
+                                        <div
+                                            class="invalid-feedback ps-2 bg-danger-90"
+                                        >
+                                            <span
+                                                class="material-icons-outlined fs-9 align-middle me-1"
+                                            >
+                                                error_outline </span
+                                            >請輸入您的帳號
+                                        </div>
+                                    </div>
+                                    <!-- 密碼 -->
+                                    <div class="mb-4 position-relative">
+                                        <div class="form-floating">
+                                            <input
+                                                type="password"
+                                                class="form-control password-input"
+                                                name="login-password"
+                                                id="login-password"
+                                                placeholder="密碼"
+                                                required
+                                            />
+                                            <label for="login-password"
+                                                >密碼</label
+                                            >
+                                            <div
+                                                class="invalid-feedback ps-2 bg-danger-90"
+                                            >
+                                                <span
+                                                    class="material-icons-outlined fs-9 align-middle me-1"
+                                                >
+                                                    error_outline </span
+                                                >請輸入您的密碼
+                                            </div>
+                                        </div>
+
+                                        <button
+                                            type="button"
+                                            class="material-icons-outlined border-0 bg-body password-icon fs-5"
+                                            data-toggle="password"
+                                            data-target="#login-password"
+                                            aria-label="顯示密碼"
+                                            aria-pressed="false"
+                                        >
+                                            <span
+                                                class="material-icons-outlined fs-5"
+                                            >
+                                                visibility_off
+                                            </span>
+                                        </button>
+                                    </div>
+                                    <!-- 忘記密碼 -->
+                                    <a
+                                        class="link-natural-50 d-block text-end mb-4 cursor-pointer"
+                                        >忘記密碼</a
+                                    >
+                                    <button
+                                        type="submit"
+                                        class="btn btn-dark btn-rwd-withIcon w-100"
+                                    >
+                                        送出<span
+                                            class="material-icons-outlined"
+                                        >
+                                            chevron_right
+                                        </span>
+                                    </button>
+                                </form>
+                            </div>
+                            <!-- 註冊連結 -->
+                            <p class="text-center">
+                                不是會員？<a
+                                    class="link-primary text-decoration-underline ms-1 cursor-pointer"
+                                    data-bs-target="#registerModal"
+                                    data-bs-toggle="modal"
+                                    >快速註冊</a
+                                >
+                            </p>
+                        </div>
+                    </div>
+                </main>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Register Modal -->
+<div
+    class="modal fade"
+    id="registerModal"
+    data-bs-backdrop="static"
+    data-bs-keyboard="false"
+    tabindex="-1"
+    aria-labelledby="registerModal"
+    aria-hidden="true"
+>
+    <div
+        class="modal-dialog modal-dialog-centered modal-fullscreen-lg2-down login-modal"
+    >
+        <div class="modal-content overflow-hidden">
+            <div class="modal-body p-0">
+                <main>
+                    <div class="d-flex">
+                        <!-- 註冊 modal 圖片 -->
+                        <div class="overflow-hidden login-img order-1">
+                            <img
+                                src="/assets/images/about/register.png"
+                                alt="login-img"
+                                class="object-fit-cover h-100"
+                            />
+                        </div>
+                        <!-- 註冊 modal 內容 -->
+                        <div class="p-6 p-sm-12 flex-grow-1 position-relative">
+                            <button
+                                class="btn border-0 login-close btnClose"
+                                data-bs-dismiss="modal"
+                                aria-label="Close"
+                            >
+                                <span class="material-icons-outlined d-block">
+                                    close
+                                </span>
+                            </button>
+                            <!-- 註冊標題 -->
+                            <h1
+                                class="text-center fs-3 fs-md-2 fw-bold mb-6 mb-md-12"
+                            >
+                                註冊
+                            </h1>
+                            <!-- 第三方登入 -->
+                            <div class="vstack gap-4 pb-6 mb-6 border-bottom">
+                                <button
+                                    type="button"
+                                    class="btn btn-outline-natural-85 btn-rwd"
+                                >
+                                    <img
+                                        src="/assets/images/google.svg"
+                                        alt="Google"
+                                        class="me-sm-1"
+                                        width="20px"
+                                    />Google
+                                </button>
+                                <button
+                                    type="button"
+                                    class="btn btn-outline-natural-85 btn-rwd"
+                                >
+                                    <img
+                                        src="/assets/images/discord.svg"
+                                        alt="Discord"
+                                        class="me-sm-1"
+                                        width="20px"
+                                    />Discord
+                                </button>
+                            </div>
+                            <!-- 註冊表單 -->
+                            <div class="mb-6 mb-md-12">
+                                <form
+                                    action="/"
+                                    method="get"
+                                    class="needs-validation"
+                                    novalidate
+                                >
+                                    <!-- 帳號 -->
+                                    <div class="form-floating mb-4">
+                                        <input
+                                            type="text"
+                                            class="form-control"
+                                            name="register-account"
+                                            id="register-account"
+                                            placeholder="帳號"
+                                            required
+                                        />
+                                        <label for="register-account"
+                                            >帳號</label
+                                        >
+                                        <div
+                                            class="invalid-feedback ps-2 bg-danger-90"
+                                        >
+                                            <span
+                                                class="material-icons-outlined fs-9 align-middle me-1"
+                                            >
+                                                error_outline </span
+                                            >請輸入您的帳號
+                                        </div>
+                                    </div>
+                                    <!-- 信箱 -->
+                                    <div class="form-floating mb-4">
+                                        <input
+                                            type="text"
+                                            class="form-control"
+                                            name="register-email"
+                                            id="register-email"
+                                            placeholder="信箱"
+                                            required
+                                        />
+                                        <label for="register-email">信箱</label>
+                                        <div
+                                            class="invalid-feedback ps-2 bg-danger-90"
+                                        >
+                                            <span
+                                                class="material-icons-outlined fs-9 align-middle me-1"
+                                            >
+                                                error_outline </span
+                                            >請輸入您的信箱
+                                        </div>
+                                    </div>
+                                    <!-- 密碼 -->
+                                    <div class="mb-4 position-relative">
+                                        <div class="form-floating">
+                                            <input
+                                                type="password"
+                                                class="form-control password-input"
+                                                name="register-password"
+                                                id="register-password"
+                                                placeholder="密碼"
+                                                required
+                                            />
+                                            <label for="register-password"
+                                                >密碼</label
+                                            >
+                                            <div
+                                                class="invalid-feedback ps-2 bg-danger-90"
+                                            >
+                                                <span
+                                                    class="material-icons-outlined fs-9 align-middle me-1"
+                                                >
+                                                    error_outline </span
+                                                >請輸入您的密碼
+                                            </div>
+                                        </div>
+                                        <button
+                                            type="button"
+                                            class="material-icons-outlined border-0 bg-body password-icon fs-5"
+                                            data-toggle="password"
+                                            data-target="#register-password"
+                                            aria-label="顯示密碼"
+                                            aria-pressed="false"
+                                        >
+                                            visibility_off
+                                        </button>
+                                    </div>
+                                    <!-- 確認密碼 -->
+                                    <div class="mb-4 position-relative">
+                                        <div class="form-floating">
+                                            <input
+                                                type="password"
+                                                class="form-control password-input"
+                                                name="register-password2"
+                                                id="register-password2"
+                                                placeholder="確認密碼"
+                                                required
+                                            />
+                                            <label for="register-password2"
+                                                >確認密碼</label
+                                            >
+                                            <div
+                                                class="invalid-feedback ps-2 bg-danger-90"
+                                            >
+                                                <span
+                                                    class="material-icons-outlined fs-9 align-middle me-1"
+                                                >
+                                                    error_outline </span
+                                                >請再次輸入您的密碼
+                                            </div>
+                                        </div>
+
+                                        <button
+                                            type="button"
+                                            class="material-icons-outlined border-0 bg-body password-icon fs-5"
+                                            data-toggle="password"
+                                            data-target="#register-password2"
+                                            aria-label="顯示密碼"
+                                            aria-pressed="false"
+                                        >
+                                            visibility_off
+                                        </button>
+                                    </div>
+                                    <!-- 同意 checkbox -->
+                                    <div class="form-check mb-4">
+                                        <input
+                                            class="form-check-input"
+                                            type="checkbox"
+                                            value="agree-terms"
+                                            id="agree-terms"
+                                            required
+                                        />
+                                        <label
+                                            class="form-check-label"
+                                            for="agree-terms"
+                                        >
+                                            我同意<a
+                                                href="user_agreement.html"
+                                                class="link-primary text-decoration-underline mx-1"
+                                                >服務條款</a
+                                            >和<a
+                                                href="privacy_policy.html"
+                                                class="link-primary text-decoration-underline ms-1"
+                                                >隱私政策</a
+                                            >
+                                        </label>
+                                        <div
+                                            class="invalid-feedback bg-danger-90"
+                                        >
+                                            <span
+                                                class="material-icons-outlined fs-9 align-middle me-1"
+                                            >
+                                                error_outline </span
+                                            >請先閱讀並同意服務條款與隱私政策
+                                        </div>
+                                    </div>
+
+                                    <button
+                                        type="submit"
+                                        class="btn btn-dark btn-rwd-withIcon w-100"
+                                    >
+                                        送出<span
+                                            class="material-icons-outlined"
+                                        >
+                                            chevron_right
+                                        </span>
+                                    </button>
+                                </form>
+                            </div>
+                            <!-- 登入連結 -->
+                            <p class="text-center">
+                                已經會員？<a
+                                    class="link-primary text-decoration-underline ms-1 cursor-pointer"
+                                    data-bs-target="#loginModal"
+                                    data-bs-toggle="modal"
+                                    >直接登入</a
+                                >
+                            </p>
+                        </div>
+                    </div>
+                </main>
+            </div>
+        </div>
+    </div>
+</div>
